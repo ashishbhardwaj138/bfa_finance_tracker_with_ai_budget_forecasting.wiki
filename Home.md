@@ -1,0 +1,1 @@
+Welcome to the bfa_finance_tracker_with_ai_budget_forecasting wiki!
