@@ -3,7 +3,7 @@
 <!--StartFragment--><p data-start="305" data-end="462"><strong data-start="305" data-end="323">Project Title:</strong> Smart Personal Finance Tracker with Email Parsing and Forecasting<br data-start="389" data-end="392">
 <strong data-start="392" data-end="404">Version:</strong> 1.1<br data-start="408" data-end="411">
 <strong data-start="411" data-end="428">Last Updated:</strong> 2025-06-02<br data-start="439" data-end="442">
-<strong data-start="442" data-end="453">Author:</strong> Vikram</p>
+<strong data-start="442" data-end="453">Author:</strong> Ashish Bhardwaj</p>
 <hr data-start="464" data-end="467">
 <h2 data-start="469" data-end="496"><strong data-start="472" data-end="496">1. Executive Summary</strong></h2>
 <p data-start="498" data-end="918">With the rising complexity of digital transactions, most individuals find it difficult to track expenses across platforms. While financial institutions send transactional emails, these messages go unutilized. This project builds a <strong data-start="729" data-end="771">privacy-first personal finance tracker</strong> that intelligently extracts, organizes, and forecasts user finances directly from their email inbox, ensuring all data processing happens locally.</p>
